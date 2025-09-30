@@ -1,0 +1,4 @@
+(fp_lib_table
+  (lib (name "__micro")(type "KiCad")(uri "${KIPRJMOD}/local.pretty/promicro.pretty")(options "")(descr ""))
+  (lib (name "__psspsk")(type "KiCad")(uri "${KIPRJMOD}/local.pretty/psspsk.pretty")(options "")(descr ""))
+)

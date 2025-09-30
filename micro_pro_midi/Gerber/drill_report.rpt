@@ -1,0 +1,25 @@
+Drill report for micro_pro_midi.kicad_pcb
+Created on Fri Mar 21 20:55:32 2025
+
+Copper Layer Stackup:
+    =============================================================
+    L1 :  F.Cu                      front
+    L2 :  B.Cu                      back
+
+
+Drill file 'micro_pro_midi-PTH.drl' contains
+    plated through holes:
+    =============================================================
+    T1  0.400mm  0.0157"  (3 holes)
+    T2  1.100mm  0.0433"  (24 holes)
+    T3  1.190mm  0.0469"  (6 holes)
+
+    Total plated holes count 33
+
+
+Drill file 'micro_pro_midi-NPTH.drl' contains
+    unplated through holes:
+    =============================================================
+    T1  3.200mm  0.1260"  (4 holes)
+
+    Total unplated holes count 4

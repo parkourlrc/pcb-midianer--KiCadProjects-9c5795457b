@@ -1,0 +1,23 @@
+https://github.com/SnowMB/pcb_library/tree/master/footprints.pretty
+
+
+USB-C Adapter Breakout
+
+https://www.amazon.de/dp/B0CSMFW817/ref=sspa_dk_detail_1?pd_rd_i=B0CSMFW817&pd_rd_w=sOIjo&content-id=amzn1.sym.6ffc9ff7-fa31-49da-8594-196e74bcf61e&pf_rd_p=6ffc9ff7-fa31-49da-8594-196e74bcf61e&pf_rd_r=8BCGEFNKE5D0ETFX1JSV&pd_rd_wg=zjJik&pd_rd_r=a147c1fc-fb92-4e68-a941-b82c291abc4f&s=ce-de&sp_csd=d2lkZ2V0TmFtZT1zcF9kZXRhaWw&th=1
+
+MICRO PRO USB-C
+
+https://www.amazon.de/Mikrocontroller-Binghe-Entwicklungsboard-Schnittstelle-kompatibel/dp/B0D6DVWT5P/ref=sr_1_3_sspa?dib=eyJ2IjoiMSJ9.wrVNwcma_G5qEdaPAGhYppLTTEAzScJYwsOYcAINTa8kIG5er_BGaRd8j3_qrDbTKiqWui9pj1bi0fqH996mjEZr08DUKJK4gSbpy3RI9zm2U3jc7lY0Vd4aPj7GI2bRNdD957dECPZ-kxSyfyYEPDQXLPYIDuiFivNNu45pWEF8KEQ1otI0MI028m153C8idcZyPQgGMHmha23TPk7KR7ZEJPUjomU5SLOWsqnLIbTah6woCQ3BlqeyrOPeMy01MvJfxFvCrwjB3ylfSPU2NpN8DG1D-tkoD9wnrllBXEs.heRbQ-hjPVaQ_FT1d36j7Ep-YFq8_nhz0PXSccWeXnY&dib_tag=se&keywords=arduino+micro+pro&qid=1741676132&sr=8-3-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&psc=1
+
+
+git init --bare
+git branch -m project/micro_pro_midi
+git remote add origin git@github.com:midianer/KiCadProjects.git
+git add .gitignore 
+git add cmds.txt 
+remote -v
+git config --list --show-origin
+git add micro_pro_midi/
+git commit -m"initial project/micro_pro_midi"
+git push -u origin project/micro_pro_midi
+
