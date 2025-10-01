@@ -10,14 +10,8 @@ MICRO PRO USB-C
 https://www.amazon.de/Mikrocontroller-Binghe-Entwicklungsboard-Schnittstelle-kompatibel/dp/B0D6DVWT5P/ref=sr_1_3_sspa?dib=eyJ2IjoiMSJ9.wrVNwcma_G5qEdaPAGhYppLTTEAzScJYwsOYcAINTa8kIG5er_BGaRd8j3_qrDbTKiqWui9pj1bi0fqH996mjEZr08DUKJK4gSbpy3RI9zm2U3jc7lY0Vd4aPj7GI2bRNdD957dECPZ-kxSyfyYEPDQXLPYIDuiFivNNu45pWEF8KEQ1otI0MI028m153C8idcZyPQgGMHmha23TPk7KR7ZEJPUjomU5SLOWsqnLIbTah6woCQ3BlqeyrOPeMy01MvJfxFvCrwjB3ylfSPU2NpN8DG1D-tkoD9wnrllBXEs.heRbQ-hjPVaQ_FT1d36j7Ep-YFq8_nhz0PXSccWeXnY&dib_tag=se&keywords=arduino+micro+pro&qid=1741676132&sr=8-3-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&psc=1
 
 
-git init --bare
-git branch -m project/micro_pro_midi
-git remote add origin git@github.com:midianer/KiCadProjects.git
-git add .gitignore 
-git add cmds.txt 
-remote -v
-git config --list --show-origin
-git add micro_pro_midi/
-git commit -m"initial project/micro_pro_midi"
-git push -u origin project/micro_pro_midi
+rename  's/micro_pro_midi/micro_pro_midi1/' micro_pro_midi.*
+
+cd xxxxxxx/prj_micro_pro_midi1_1//scripts
+. ./manufacturing6.sh 
 
