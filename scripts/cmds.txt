@@ -1,0 +1,33 @@
+xfce4-terminal --working-directory /media/guenter/e2f635ed-b259-42b1-a74a-a11918905714/Kicad6Projekte/amp_supply_hv
+
+cd /media/guenter/e2f635ed-b259-42b1-a74a-a11918905714/Kicad6Projekte/amp_supply_hv
+
+
+meld amp_supply_hv.kicad_pcb test.kicad_pcb
+
+python3 scripts/footp_ref.py amp_supply_hv.kicad_pcb
+
+meld /media/guenter/e2f635ed-b259-42b1-a74a-a11918905714/Kicad6Projekte/amp_supply_hv ~/rstest/KiCadProjekte/privat/amp_supply_hv
+
+
+cd ledx8
+rename  's/ledx8/ledx2/' ledx8.*
+
+git init
+git branch -m project/ledx2
+git remote add origin git@github.com:midianer/KiCadProjects.git
+git add .gitignore 
+git add scripts/cmds.txt 
+git remote -vv
+git config --list --show-origin
+git add ledx2/
+git commit -m"initial project/ledx2"
+git push -u origin project/ledx2
+
+
+
+
+
+
+
+

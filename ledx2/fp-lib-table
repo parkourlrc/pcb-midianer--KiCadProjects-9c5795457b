@@ -1,0 +1,4 @@
+(fp_lib_table
+  (lib (name "LM2575Mod_V1.1")(type "KiCad")(uri "$(KIPRJMOD)/LM2575Mod_V1.1.pretty")(options "")(descr ""))
+  (lib (name "PSSPSK")(type "KiCad")(uri "${KIPRJMOD}/local.pretty/psspsk.pretty")(options "")(descr ""))
+)
